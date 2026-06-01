@@ -4,13 +4,48 @@ body{
 }
 
 h1{
-    text-align: center;
-    color: #003366;
+    color: black;
 }
+
+/* ===== TABELA 1 ===== */
+
+#tabela1{
+    border-collapse: collapse;
+    width: 90%;
+    margin-bottom: 40px;
+}
+
+#tabela1 th{
+    border: 2px solid #555;
+    background-color: #e3a73d;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+}
+
+#tabela1 td{
+    border: 2px solid #555;
+    width: 200px;
+    height: 180px;
+    text-align: center;
+    background-color: #f3f3f3;
+}
+
+#tabela1 td:first-child{
+    background-color: #e3a73d;
+    font-weight: bold;
+}
+
+#intervalo{
+    background-color: #e3a73d !important;
+    height: 20px !important;
+    font-weight: bold;
+}
+
+/* ===== TABELA 2 ===== */
 
 #tabela2{
     border-collapse: collapse;
-    margin: auto;
     width: 90%;
 }
 
@@ -36,7 +71,6 @@ h1{
     font-weight: bold;
 }
 
-/* Alternar cores das linhas */
 #tabela2 tr:nth-child(even) td:not(:first-child){
     background-color: #ffffff;
 }
