@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+h1{
+    text-align: center;
+    color: #003366;
+}
+
+#tabela2{
+    border-collapse: collapse;
+    margin: auto;
+    width: 90%;
+}
+
+#tabela2 th{
+    border: 2px solid white;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #e1702f;
+    color: white;
+}
+
+#tabela2 td{
+    border: 1px solid #ccc;
+    height: 60px;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+#tabela2 td:first-child{
+    background-color: #e1702f;
+    color: white;
+    font-weight: bold;
+}
+
+/* Alternar cores das linhas */
+#tabela2 tr:nth-child(even) td:not(:first-child){
+    background-color: #ffffff;
+}
+
+#tabela2 tr:nth-child(odd) td:not(:first-child){
+    background-color: #e8e8e8;
+}
